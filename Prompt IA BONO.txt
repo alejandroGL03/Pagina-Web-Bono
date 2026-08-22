@@ -1,0 +1,62 @@
+Prompt IA BONO
+
+-okey dudas, los h no tienen que quedar como juntos en todo lado? es que claro priemra vez que toco ete codigo, pero osea hay algun orden o  pq voy asi <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW M4 Competition</title>
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+    <div class="container">
+    <h1 class="display-1 text-center">BMW M4 Competition</h1>
+
+    <div class="text-center">
+        <img src="1.jpg" class="img-fluid" alt="BMW M4 Competition">
+    </div>
+
+    <p class="text-center mt-4">
+        El BMW M4 Competition combina potencia, diseño y tecnología
+        para ofrecer una experiencia de conducción excepcional.
+    </p>
+
+    <h2 class="text-center mt-5">Especificaciones</h2>
+    <div class="row text-center">
+
+    <div class="col">
+        <h3>Motor</h3>
+        <p>3.0L Twin-Turbo</p>
+    </div>
+
+    <div class="col">
+        <h3>Potencia</h3>
+        <p>503 HP</p>
+    </div>
+
+    <div class="col">
+        <h3>Torque</h3>
+        <p>650 Nm</p>
+    </div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
+
+-pregunta, eso que se centra automatico y quedan las 3 en fila ya es cosa de bootstrap si? pq pues yo pense que iba a quedar en fila.
+
+-Pregunta como es que se funcionan y se ponen esas cards? ósea como puedo organizarlos o ponerles imagenes
+
+-Como hago que se parta entre lo del fondo blanco y negro, y esas 3 imagens tamb, lo que tenia pensado es que al lado de esa imagen principal colocar una linea de los colores de bmw vertical  que separa las 2 imágenes con un vertical 
+
+-Vamos excelente, lo unico que falta es la parte de arriba , osea yo quiero que esos 2 cuadros de la derecha tengas la foto un contexto abajo y el espacio con la foto de abajo q tmb tiene su contexto 
